@@ -1,0 +1,25 @@
+name: OrganizaCaronas
+options:
+  bundleIdPrefix: br.org.mocidadecampineiro
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  OrganizaCaronas:
+    type: application
+    platform: iOS
+    sources:
+      - OrganizaCaronas
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: br.org.mocidadecampineiro.organizacaronas
+        PRODUCT_NAME: OrganizaCaronas
+        MARKETING_VERSION: "6.4"
+        CURRENT_PROJECT_VERSION: "64"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_CFBundleDisplayName: "Organiza Caronas"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchStoryboardName: ""
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
