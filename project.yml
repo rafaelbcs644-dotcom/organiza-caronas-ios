@@ -16,6 +16,7 @@ targets:
         MARKETING_VERSION: "6.4"
         CURRENT_PROJECT_VERSION: "64"
         TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Organiza Caronas"
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
         INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
